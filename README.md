@@ -2,7 +2,7 @@
 <h3 align="center">Business-minded Software Engineer · Casablanca, Morocco</h3>
 
 <p align="center">
-I build websites and tools that help e-commerce businesses and SMEs in Morocco & the Gulf <b>save time, cut costs and get more clients</b>.
+I build the software that runs your business: systems, integrations and automation that help e-commerce brands and SMEs in Morocco & the Gulf <b>save time and cut costs</b>.
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ I start with the business problem, not the code. I look at where your team loses
 
 **Focus:** e-commerce & operations: orders, inventory, delivery, per-product profitability.
 
-### 🌐 Websites for local businesses: from 2,499 MAD
+### 🌐 Also: websites for local businesses, from 2,499 MAD
 
 Custom design · Google & Maps setup · WhatsApp + contact form · professional email · free hosting · support after launch.
 👉 [yassinefaidi.com/website-design](https://yassinefaidi.com/website-design/)
