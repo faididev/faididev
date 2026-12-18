@@ -6,7 +6,7 @@ I build websites and tools that help e-commerce businesses and SMEs in Morocco &
 </p>
 
 <p align="center">
-  <a href="https://yassinefaidi.com"><img src="https://img.shields.io/badge/Website-yassinefaidi.com-ff9a00?style=for-the-badge" alt="Website"/></a>
+  <a href="https://yassinefaidi.com"><img src="https://img.shields.io/badge/Website-yassinefaidi.com-000000?style=for-the-badge" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/faididev/"><img src="https://img.shields.io/badge/LinkedIn-faididev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://wa.me/212670453409"><img src="https://img.shields.io/badge/WhatsApp-Free%2020--min%20call-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <a href="mailto:contact@yassinefaidi.com"><img src="https://img.shields.io/badge/Email-contact%40yassinefaidi.com-222?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
